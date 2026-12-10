@@ -52,7 +52,7 @@ const UPLOAD = 'https://www.googleapis.com/upload/drive/v3';
 
 const $ = id => document.getElementById(id);
 const cid = $('cid');
-cid.value = localStorage.getItem('spike.clientId') || '';
+cid.value = localStorage.getItem('spike.clientId') || '845543626634-3pdpqcpit3idft6a97o67h2aam9rid1f.apps.googleusercontent.com';
 cid.addEventListener('change', () => localStorage.setItem('spike.clientId', cid.value.trim()));
 
 let token = null, fileId = null, tokenClient = null;
