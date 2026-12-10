@@ -1,3 +1,23 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ziele-App</title>
-<style>body{margin:0;background:#14101C;color:#F1ECF8;font:16px system-ui;padding:32px 20px}a{color:#BFE0FF}</style></head>
-<body><h1>Ziele-App</h1><p>Hier entsteht die App. Im Moment gibt es nur den <a href="spike/">Drive-Test</a>.</p></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14101C">
+<meta name="color-scheme" content="dark">
+<title>Ziele-App</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="view" role="main"></div>
+<nav id="nav" aria-label="Hauptnavigation"></nav>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+<script src="https://accounts.google.com/gsi/client" async defer onload="window.dispatchEvent(new Event('gsi-ready'))"></script>
+</body>
+</html>
