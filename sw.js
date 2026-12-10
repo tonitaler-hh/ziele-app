@@ -1,5 +1,5 @@
 // Offline-Start: erst Netz (damit Updates sofort ankommen), sonst gespeicherte Kopie.
-const CACHE = 'ziele-app-v1';
+const CACHE = 'ziele-app-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'figur.png',
   'fonts/fonts.css', 'fonts/fraunces-normal.woff2', 'fonts/fraunces-italic.woff2', 'fonts/inter-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png'];
